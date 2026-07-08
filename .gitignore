@@ -1,0 +1,5 @@
+build/
+__pycache__/
+*.pyc
+.~lock.*#
+Pulse/File Type 1 - PULSE_Retail_Sales_2024.xlsx
